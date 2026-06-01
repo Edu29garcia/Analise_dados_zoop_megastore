@@ -1,0 +1,13 @@
+Carregue o arquivo vendas.csv em um DataFrame.
+
+Desafio de limpeza: Verifique a existência de dados ausentes (NaN) ou duplicados. O arquivo pode conter algumas linhas com valor_venda ou quantidade nulos. Decida a melhor estratégia: removê-los ou preenchê-los? Justifique sua escolha.
+
+Calcule o faturamento total (valor_venda * quantidade) para cada registro e crie uma nova coluna chamada faturamento.
+
+Agrupe os dados por mês para visualizar a tendência de faturamento.
+
+Agrupe os dados por categoria para entender a distribuição do faturamento.
+
+Use o Matplotlib para criar duas visualizações simples:
+Um gráfico de linha mostrando o faturamento total por mês.
+Um gráfico de barras mostrando o faturamento total por categoria.
